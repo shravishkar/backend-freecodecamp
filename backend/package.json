@@ -2,6 +2,14 @@
   "name": "backend",
   "version": "1.0.0",
   "description": "",
+  "homepage": "https://github.com/shravishkar/backend-freecodecamp#readme",
+  "bugs": {
+    "url": "https://github.com/shravishkar/backend-freecodecamp/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shravishkar/backend-freecodecamp.git"
+  },
   "license": "ISC",
   "author": "shravan",
   "type": "commonjs",
